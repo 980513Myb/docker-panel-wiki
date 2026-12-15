@@ -266,7 +266,7 @@ onBeforeUnmount(() => timer && clearInterval(timer))
         </div>
         <div class="dp-screenshot-frame">
           <div class="dp-screenshot-frame__bar"><i></i><i></i><i></i><span>DOCKER-PANEL / AGENT NODES</span></div>
-          <img class="dp-screenshot-image" :src="base('/assets/wiki/agent-nodes-v4.png')" alt="Docker-Panel Agent 多节点管理" />
+          <img class="dp-screenshot-image" :src="base('/assets/wiki/agent-nodes-v5.png')" alt="Docker-Panel Agent 多节点管理" />
         </div>
       </section>
 
