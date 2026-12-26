@@ -1,18 +1,24 @@
 import { defineConfig } from 'vitepress'
 
 const isGitHubPages = Boolean(process.env.GITHUB_ACTIONS)
+const repoName = process.env.GITHUB_REPOSITORY?.split('/')[1] ?? 'docker-panel-wiki'
 
 export default defineConfig({
   lang: 'zh-CN',
   title: 'Docker-Panel Wiki',
   description: '以 Docker 服务导航为核心的一体化导航与容器管理平台',
-  base: isGitHubPages ? '/docker-panel-wiki/' : '/',
+  base: isGitHubPages ? `/${repoName}/` : '/',
   cleanUrls: true,
   outDir: '../site',
   head: [
-    ['link', { rel: 'icon', href: isGitHubPages ? '/docker-panel-wiki/assets/favicon.png' : '/assets/favicon.png' }],
+    ['link', { rel: 'icon', href: isGitHubPages ? `/${repoName}/assets/favicon.png` : '/assets/favicon.png' }],
     ['meta', { name: 'theme-color', content: '#080b10' }],
-    ['meta', { name: 'color-scheme', content: 'dark light' }]
+    ['meta', { name: 'color-scheme', content: 'dark light' }],
+    ['meta', { property: 'og:type', content: 'website' }],
+    ['meta', { property: 'og:title', content: 'Docker-Panel Wiki' }],
+    ['meta', { property: 'og:description', content: '以 Docker 服务导航为核心的一体化导航与容器管理平台：安装教程、使用教程与版本日志。' }],
+    ['meta', { property: 'og:image', content: `https://980513myb.github.io/${repoName}/assets/wiki/og-image.jpg` }],
+    ['meta', { name: 'twitter:card', content: 'summary_large_image' }]
   ],
   themeConfig: {
     logo: '/assets/brand-logo.png',
@@ -87,5 +93,5 @@ export default defineConfig({
     theme: { light: 'github-light', dark: 'github-dark' },
     lineNumbers: true
   },
-  sitemap: { hostname: 'https://980513myb.github.io/docker-panel-wiki/' }
+  sitemap: { hostname: `https://980513myb.github.io/${repoName}/` }
 })

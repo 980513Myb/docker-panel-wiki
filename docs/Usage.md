@@ -27,7 +27,7 @@ next:
   <div class="dp-panel"><h3>系统操作</h3><p>面向日常使用，负责明暗模式、系统设置、退出登录、备份与维护。</p></div>
 </div>
 
-![导航页 / 自动生成卡片后的首页](/assets/wiki/usage-navigation-overview-v3.png)
+![导航页 / 自动生成卡片后的首页](/assets/wiki/usage-navigation-overview-v3.webp)
 
 <p style="color: var(--vp-c-danger-1); font-weight: 600;">首次进入面板，请先点击右上角设置图标 → “<a href="#自动地址" style="color: inherit; text-decoration: underline; text-underline-offset: 3px;">自动地址</a>”，配置容器所在主机的内网地址，并填写外网地址或配置 Lucky 自动获取。保存配置后，再点击一次“强制更新所有卡片”。注意：此操作可覆盖内网地址和图标，手动外网地址与 Lucky 自动地址保持各自来源。</p>
 
@@ -62,7 +62,7 @@ next:
 开启液态玻璃后，卡片背景透明度和卡片弹窗透明度固定为 0%，暂时不可调整；关闭后恢复原设置。背景较复杂时可适当增加模糊度，并降低玻璃强度，以保证文字清晰。
 :::
 
-![卡片设置 / 液态玻璃、透明度与状态提示](/assets/wiki/card-settings-v2.png)
+![卡片设置 / 液态玻璃、透明度与状态提示](/assets/wiki/card-settings-v2.webp)
 
 ### 背景设置
 
@@ -117,7 +117,7 @@ Dashboard 显示配置可控制首页顶部内容：
 
 页脚可填写备案信息、版权说明或其他自定义文字。不填写时导航页不会显示页脚；填写后可选择显示位置，例如底部居中。
 
-![页面设置 / 浏览器图标、抽屉栏液态玻璃与页面布局](/assets/wiki/page-settings-v2.png)
+![页面设置 / 浏览器图标、抽屉栏液态玻璃与页面布局](/assets/wiki/page-settings-v2.webp)
 
 ### 标语时间
 
@@ -170,7 +170,7 @@ Dashboard 显示配置可控制首页顶部内容：
 3. 点击“应用到未编辑卡片”，系统会为未手动编辑过的卡片补全地址和图标。
 4. 第一次安装使用，可点击“强制更新所有卡片”，确认后统一补全内网地址和图标；手动外网地址与 Lucky 自动地址保持原有来源。后续新增容器卡片会按配置自动补全。
 
-![自动地址 / Lucky 自动获取、地址保护与批量补全](/assets/wiki/automatic-address-v4.png)
+![自动地址 / Lucky 自动获取、地址保护与批量补全](/assets/wiki/automatic-address-v4.webp)
 
 #### Lucky 自动获取
 
@@ -180,7 +180,7 @@ Dashboard 显示配置可控制首页顶部内容：
 先进入 Lucky 的“设置”页面，滚动到底部“开发者设置”，启用 API Token（界面中也可能标为“OpenToken 开关”），然后点击“保存配置”。将该页面提供的 OpenToken / API Token 填入 Docker-Panel 的 Lucky 连接“访问令牌”中；未开启时无法通过该令牌读取规则。不同版本的名称和入口请以实际设置页面为准。
 :::
 
-![Lucky 设置 / 页面底部启用 OpenToken 并保存配置](/assets/wiki/lucky-opentoken-settings-v1.png)
+![Lucky 设置 / 页面底部启用 OpenToken 并保存配置](/assets/wiki/lucky-opentoken-settings-v1.webp)
 
 1. 在“Docker 节点”中选择要配置的本机或 Agent 节点，再将外网地址切换为“Lucky 自动获取”。这里选择的是地址预设，不会切换后台管理节点或前端导航。
 2. 点击“配置 Lucky”，填写面板后端可访问的 Lucky 管理地址（例如 `http://192.168.1.10:16601`）和在 Lucky 设置中启用的 OpenToken / API Token，启用并保存连接。令牌由 DP 后端读取规则使用，保存后不会回显。
@@ -201,7 +201,7 @@ Lucky 管理地址用于 DP 后端读取反向代理规则，应填写后端能�
 
 节点容器被识别后，会按所属节点的地址预设拼接宿主机映射端口，再自动写入对应导航卡片，不会混用其他服务器的访问地址。
 
-![自动地址 / Agent 节点地址预设](/assets/wiki/agent-node-addresses-v2.png)
+![自动地址 / Agent 节点地址预设](/assets/wiki/agent-node-addresses-v2.webp)
 
 ### 容器卡片管理
 
@@ -231,7 +231,7 @@ Lucky 管理地址用于 DP 后端读取反向代理规则，应填写后端能�
 
 隐藏后仍可在 Docker 面板中管理容器。
 
-![隐藏容器 / 容器卡片管理](/assets/wiki/hidden-containers-v2.png)
+![隐藏容器 / 容器卡片管理](/assets/wiki/hidden-containers-v2.webp)
 
 ### 集成服务
 
@@ -246,9 +246,9 @@ Lucky 管理地址用于 DP 后端读取反向代理规则，应填写后端能�
 - 维护外部工具地址。
 - 把 Docker 服务和非 Docker 服务放在同一导航页。
 
-![集成服务 / NAS 接入配置](/assets/wiki/integrated-service-config-v3.png)
+![集成服务 / NAS 接入配置](/assets/wiki/integrated-service-config-v3.webp)
 
-![集成服务 / 卡片展示效果](/assets/wiki/integrated-service-dashboard-v2.png)
+![集成服务 / 卡片展示效果](/assets/wiki/integrated-service-dashboard-v2.webp)
 
 ### 面板监控
 
@@ -266,13 +266,13 @@ Lucky 管理地址用于 DP 后端读取反向代理规则，应填写后端能�
 
 目前可用于查看并操作 Emby、qBittorrent、Symedia 和 MoviePilot V2 等服务：例如查看 Emby 播放进度、qBittorrent 下载任务、Symedia 链接与归档任务，以及 MoviePilot V2 的订阅和下载队列。
 
-![面板监控 / 服务配置](/assets/wiki/panel-monitoring-config-v2.png)
+![面板监控 / 服务配置](/assets/wiki/panel-monitoring-config-v2.webp)
 
-![面板监控 / 服务总览](/assets/wiki/panel-monitoring-summary-v2.png)
+![面板监控 / 服务总览](/assets/wiki/panel-monitoring-summary-v2.webp)
 
-![面板监控 / 完整监控看板](/assets/wiki/panel-monitoring-overview-v2.png)
+![面板监控 / 完整监控看板](/assets/wiki/panel-monitoring-overview-v2.webp)
 
-![面板监控 / 卡片详情](/assets/wiki/panel-monitoring-detail-v2.png)
+![面板监控 / 卡片详情](/assets/wiki/panel-monitoring-detail-v2.webp)
 
 ### 搜索引擎
 
@@ -320,13 +320,13 @@ Lucky 管理地址用于 DP 后端读取反向代理规则，应填写后端能�
 
 若删除当前选中的默认分组，系统会自动切换为分组列表中的第一个分组，不会重新创建默认分组。
 
-![分组管理 / 服务分类](/assets/wiki/group-management-v2.png)
+![分组管理 / 服务分类](/assets/wiki/group-management-v2.webp)
 
 #### 本机与 Agent 默认分组
 
 可分别设置“新增本机容器卡片加入”和“新增 Agent 节点容器卡片加入”的默认分组。本机 Docker 自动识别的新容器与所有 Agent 节点自动识别的新容器，会各自进入预先选择的分组，方便将本地服务与远程服务器服务按用途整理。
 
-![分组管理 / Agent 节点默认分组](/assets/wiki/agent-default-group-v2.png)
+![分组管理 / Agent 节点默认分组](/assets/wiki/agent-default-group-v2.webp)
 
 ## 后端容器面板
 
@@ -351,7 +351,7 @@ Lucky 管理地址用于 DP 后端读取反向代理规则，应填写后端能�
 - 创建更新任务。
 - 查看升级任务进度、结果和日志。
 
-![Docker 工作台 / 容器管理与更新任务](/assets/wiki/docker-workbench-list-v4.png)
+![Docker 工作台 / 容器管理与更新任务](/assets/wiki/docker-workbench-list-v4.webp)
 
 ### Compose 项目
 
@@ -378,9 +378,9 @@ Compose 项目页面用于按项目查看和维护服务。
 同时建议使用 `/vol1/1000/docker:/vol1/1000/docker:rw` 将 NAS 中的 Compose 项目根目录映射进容器。`rw` 可用于扫描项目、在线编辑 YAML 和重建项目；如果写成 `ro`，面板只能读取，无法编辑 YAML 文件，推荐使用 `rw`。
 :::
 
-![Compose 项目 / 项目列表](/assets/wiki/compose-projects-v4.png)
+![Compose 项目 / 项目列表](/assets/wiki/image-c101a31a.webp)
 
-![Compose 项目 / 项目详情](/assets/wiki/compose-project-detail-v3.png)
+![Compose 项目 / 项目详情](/assets/wiki/image-35d97258.webp)
 
 ### 定时重启
 
@@ -396,23 +396,21 @@ Compose 项目页面用于按项目查看和维护服务。
 
 不建议对数据库、认证、网关等关键服务随意开启定时重启。
 
-![定时重启 / 新建任务与容器选择](/assets/wiki/scheduled-restart-v3.png)
+![定时重启 / 新建任务与容器选择](/assets/wiki/image-b7d28a72.webp)
 
 ### Docker 设置
 
 Docker 设置用于控制容器的更新检查、镜像自动升级与旧镜像清理。
 
+![Docker 设置 / 总览](/assets/wiki/image-3fd0a209.webp)
+
 #### 更新检查跳过
 
 勾选后的容器不会参与“待更新”扫描，也不会自动进行镜像比较。适合不希望频繁检查或暂不升级的服务。
 
-![Docker 设置 / 更新检查跳过](/assets/wiki/update-check-skip-v2.png)
-
 #### 镜像自动升级
 
 可选择需要自动升级的容器。系统检测到新镜像后会自动创建升级任务，并按任务顺序执行；升级失败时会保留并恢复旧容器，避免服务直接中断。
-
-![Docker 设置 / 镜像自动升级](/assets/wiki/automatic-image-upgrade-v2.png)
 
 #### 容器自动恢复
 
@@ -421,8 +419,6 @@ Docker 设置用于控制容器的更新检查、镜像自动升级与旧镜像�
 选择列表会显示当前节点的全部容器，支持按名称或镜像搜索和全选。普通管理员登录时可查看全部容器；使用 B 密码进入安全模式后，安全中心已设置隐藏的容器不会显示在列表中。
 
 可按需开启异常停止与健康检查恢复、CPU 持续超限和内存持续超限，并设置 CPU/内存阈值、连续超限时间、最大尝试次数及失败冷却时间。系统只会对已选择的容器执行恢复；面板自身和手动停止的容器不会触发自动恢复。
-
-![Docker 设置 / 容器自动恢复](/assets/wiki/container-auto-recovery-v3.png)
 
 #### 旧镜像清理
 
@@ -449,7 +445,7 @@ Agent 用于把远程 VPS、NAS 或其他 Docker 服务器接入 Docker-Panel。
 
 节点支持添加、重命名、编辑地址预设、吊销连接和删除。添加节点时使用面板生成的接入信息完成注册，不需要把远程 Docker Socket 暴露到公网。
 
-![Agent 管理 / 多服务器节点总览](/assets/wiki/agent-nodes-v5.png)
+![Agent 管理 / 多服务器节点总览](/assets/wiki/image-38613853.webp)
 
 **周期流量与三网质量**
 
@@ -472,7 +468,7 @@ Agent 用于把远程 VPS、NAS 或其他 Docker 服务器接入 Docker-Panel。
 
 点击节点卡片空白处或“详情”可展开节点详情，查看在线状态、运行时间、系统架构、Agent 版本、Docker 可用状态、内存与磁盘用量，以及实时和累计上传下载。详情页同时展示周期流量、三网延迟与丢包，以及最近 24 小时的 CPU、内存、磁盘和网络曲线，每 5 分钟一个记录点。底部节点栏可直接切换查看其他节点，点击右上角关闭按钮返回总览。
 
-![Agent 管理 / 节点详情、三网质量与最近 24 小时性能记录](/assets/wiki/agent-node-detail-v2.png)
+![Agent 管理 / 节点详情、三网质量与最近 24 小时性能记录](/assets/wiki/image-db88299f.webp)
 
 ### SSH 终端
 
@@ -485,7 +481,7 @@ SSH 终端用于在 Docker-Panel 内集中管理主机 SSH 连接。无需离开
 - 终端区域支持命令交互；底部文件区域可在连接成功后浏览远程文件，便于在维护时同时处理命令和文件。
 - 侧栏会展示主机的 CPU、内存、存储、网络流量等概览信息，方便确认当前连接主机的基本状态。
 
-![SSH 终端 / 连接与文件管理](/assets/wiki/ssh-terminal-v2.png)
+![SSH 终端 / 连接与文件管理](/assets/wiki/image-dcbd261e.webp)
 
 ### 挂载检查
 
@@ -506,7 +502,7 @@ SSH 终端用于在 Docker-Panel 内集中管理主机 SSH 连接。无需离开
 挂载检查只负责诊断，不会自动修改挂载或修复文件。非 Compose 容器没有可检查的 Compose YAML，不代表挂载异常。
 :::
 
-![挂载检查 / 面板挂载与 Compose YAML 路径诊断](/assets/wiki/mount-inspection-v1.png)
+![挂载检查 / 面板挂载与 Compose YAML 路径诊断](/assets/wiki/image-9636bf03.webp)
 
 ### 图标库
 
@@ -522,7 +518,7 @@ SSH 终端用于在 Docker-Panel 内集中管理主机 SSH 连接。无需离开
 
 图标库适合集中维护常用服务图标，例如媒体服务、下载工具、NAS 工具、代理服务、监控服务和自建应用。
 
-![图标库 / 服务图标管理](/assets/wiki/icon-library-v3.png)
+![图标库 / 服务图标管理](/assets/wiki/image-4499df8c.webp)
 
 ### 代理设置
 
@@ -547,37 +543,14 @@ SSH 终端用于在 Docker-Panel 内集中管理主机 SSH 连接。无需离开
 - “并行测试全部”可快速检查所有镜像源的当前连通性，建议先测试再保存。
 - 兜底拉取仅在 Docker 原生拉取失败时启用，不会替代宿主机 Docker 的正常拉取流程。
 
-![代理设置 / 更新检测、Telegram 与镜像源兜底拉取](/assets/wiki/proxy-settings-v4.png)
+![代理设置 / 更新检测、Telegram 与镜像源兜底拉取](/assets/wiki/image-cc978d48.webp)
 
-### 安全中心
-
-安全中心对应后台“安全模式”，用于配置隐藏访问、受保护容器及受控清理范围。可在页面右上角启用或停用；停用时保留配置，但 B / C 密码登录暂不生效。
-
-#### 密码与隐藏访问
-
-- **A 密码**：当前管理员密码，用于正常登录，以及首次设置、更改或重置 B / C 密码时验证身份。
-- **B 密码**：使用同一用户名和 B 密码登录隐藏面板。勾选的受保护容器及其关联镜像、Compose、统计、详情和控制内容会隐藏；正常管理员使用 A 密码登录时仍可查看完整资源。
-- **C 密码**：在登录页输入时仍提示普通密码错误，但会累计连续命中次数。连续正确输入达到配置阈值后，创建受控清理任务；输入 A、B 或其他错误密码会清零计数。
-
-#### 受保护容器与清理范围
-
-在“受保护容器”中选择需要保护的容器，系统会同时保护其当前使用的镜像。再按需配置“销毁节点与业务资源”和“Compose 允许目录”，逐项核对目标节点、业务容器、镜像、无端点的自定义网络及允许目录内的 Compose 项目文件夹。
-
-Compose 允许目录每行填写一个实际根目录，只允许清理这些目录内、由 Docker 已发现的 Compose 配置定位到的项目文件夹，不接受任意文件路径。配置完成后保存，并按页面提示验证 A 密码。
-
-::: danger 清理任务不可取消
-C 密码达到连续命中阈值后，创建的清理任务不可取消。启用前请确认目标资源与目录边界，并提前备份重要配置和数据，不要在生产环境随意测试。
-
-任务不会删除 Docker 卷、Docker-Panel 容器、面板数据库、Docker 根目录或操作系统文件；但允许目录内的项目文件夹可能包含业务数据，清理前务必核对。
-:::
-
-![安全中心 / 隐藏访问、受保护容器与受控清理范围](/assets/wiki/security-center-v1.png)
 
 ### 消息通知
 
 消息通知用于把面板的重要事件主动发送到 Telegram 或企业微信。配置完成后，可在不打开面板的情况下及时获知更新检查、定时任务、容器状态和 Agent 节点变化。
 
-![消息通知 / 渠道设置](/assets/wiki/message-notification-channels-v2.png)
+![消息通知 / 渠道设置](/assets/wiki/image-c1375d6c.webp)
 
 #### 配置渠道
 
@@ -601,29 +574,40 @@ C 密码达到连续命中阈值后，创建的清理任务不可取消。启用
 
 **Agent 到期提醒**：进入到期前 7 天内，每天 08:00 提醒；进入到期前 3 天内，每天 08:00 和 20:00 提醒。可在该事件对应的 Telegram、企业微信列分别勾选，点击“保存规则”后生效；接收渠道需先完成配置并启用。
 
-![消息通知 / 通知规则与 Agent 到期提醒](/assets/wiki/message-notification-rules-v3.png)
+![消息通知 / 通知规则与 Agent 到期提醒](/assets/wiki/image-e91a54ba.webp)
 
 #### 查看发送记录
 
 “发送记录”会保留每次通知的发送时间、目标渠道和结果。测试通知或实际事件未收到消息时，可先查看该记录，再检查渠道凭据、网络连通性和已勾选的通知规则。
 
+
 ### 底部与系统操作
 
 对应后台底部的明暗模式、系统设置和退出登录，是日常使用时最常用的基础操作。
 
-#### 明亮模式
+#### 日志
 
-明亮模式用于切换界面显示风格。根据使用环境选择明亮或深色显示，方便白天、夜间或大屏展示时查看。
+日志用于查看面板自身的运行记录，排查登录、配置保存、任务执行和接口调用等问题时，先到这里看最近的记录，再结合故障自检定位原因。
+
+
+#### 安全模式
+
+安全模式用于给面板登录和敏感操作加一层自定义保护。改完点右上角“保存设置”生效。
+
+- **安全总开关**：开启后启用自定义登录保护；关闭后恢复默认登录策略。
+- **敏感操作确认**：开启后，停止和重启容器前会再次确认；清空容器、Compose 和镜像任务记录时始终确认。
+- **登录与会话**：可设置连续失败次数（达到后锁定）、锁定时长（分钟，锁定后多久允许重试）和登录有效期（从登录或保存设置时起计算，到期后重新登录）。
+- **访问限制**：可填写 IP 白名单，留空允许所有地址，可逐行输入 IP 或 CIDR。页面会显示当前直连地址；使用反向代理时此处识别的是代理地址，请在代理端限制访客 IP。
+- **登录会话**：列出当前全部登录会话及有效期，可一键“退出其他会话”。
+- **最近登录记录**：页面下方列出最近的登录记录，包含登录时间、来源 IP 和成功/失败结果，方便核对是否有异常登录。
+
+![安全模式 / 安全模式、登录锁定与访问限制](/assets/wiki/image-98413f54.webp)
 
 #### 系统设置
 
 系统设置用于进入面板基础配置区域，处理账户、安全、全局偏好和运行参数等设置。
 
-#### 退出登录
-
-退出登录会结束当前后台会话。公共设备或共享电脑使用后建议主动退出。
-
-#### 备份与维护
+##### 备份与恢复
 
 备份与恢复用于导出和恢复 Docker-Panel 的导航配置与 Agent 节点信息，适合迁移面板、重建环境或在升级前保留当前配置。
 
@@ -637,6 +621,16 @@ C 密码达到连续命中阈值后，创建的清理任务不可取消。启用
 
 迁移或升级前建议先导出备份；需要恢复时，在目标面板选择备份文件即可还原导航、节点和相关配置。
 
-![备份与恢复 / 导出与恢复](/assets/wiki/backup-restore-v2.png)
+![备份与恢复 / 导出与恢复](/assets/wiki/image-263254f8.webp)
+
+#### 明亮模式
+
+明亮模式用于切换界面显示风格。根据使用环境选择明亮或深色显示，方便白天、夜间或大屏展示时查看。
+
+#### 退出登录
+
+退出登录会结束当前后台会话。公共设备或共享电脑使用后建议主动退出。
+
+
 
 遇到问题时进入 [故障自检](Troubleshooting.md)。

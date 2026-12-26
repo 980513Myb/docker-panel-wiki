@@ -20,7 +20,25 @@ function decorateScreenshotSlots() {
   })
 }
 
-onMounted(decorateScreenshotSlots)
+function setupLightbox() {
+  document.addEventListener('click', (event) => {
+    const img = (event.target as HTMLElement).closest('.vp-doc img') as HTMLImageElement | null
+    if (!img) return
+    const overlay = document.createElement('div')
+    overlay.className = 'dp-lightbox'
+    const big = document.createElement('img')
+    big.src = img.currentSrc || img.src
+    big.alt = img.alt
+    overlay.appendChild(big)
+    overlay.addEventListener('click', () => overlay.remove())
+    document.body.appendChild(overlay)
+  })
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') document.querySelector('.dp-lightbox')?.remove()
+  })
+}
+
+onMounted(() => { decorateScreenshotSlots(); setupLightbox() })
 watch(() => page.value.relativePath, () => nextTick(decorateScreenshotSlots))
 </script>
 

@@ -2170,3 +2170,8 @@ button {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* 图片点击放大 */
+.vp-doc img { cursor: zoom-in; }
+.dp-lightbox { position: fixed; inset: 0; z-index: 9999; background: rgba(5,8,14,.88); display: flex; align-items: center; justify-content: center; cursor: zoom-out; }
+.dp-lightbox img { max-width: 96vw; max-height: 94vh; border-radius: 10px; box-shadow: 0 24px 80px rgba(0,0,0,.55); }
