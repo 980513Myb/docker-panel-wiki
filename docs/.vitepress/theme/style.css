@@ -2175,3 +2175,84 @@ button {
 .vp-doc img { cursor: zoom-in; }
 .dp-lightbox { position: fixed; inset: 0; z-index: 9999; background: rgba(5,8,14,.88); display: flex; align-items: center; justify-content: center; cursor: zoom-out; }
 .dp-lightbox img { max-width: 96vw; max-height: 94vh; border-radius: 10px; box-shadow: 0 24px 80px rgba(0,0,0,.55); }
+
+/* 开场动画 */
+.dp-splash { position: fixed; inset: 0; z-index: 10000; overflow: hidden; display: flex; align-items: center; justify-content: center; background: radial-gradient(120% 120% at 50% 0%, #16233f 0%, #0a0f1c 55%, #05070d 100%); color: #f4f7ff; transition: opacity .65s ease, transform .65s ease, filter .65s ease; font-family: inherit; }
+.dp-splash.leaving { opacity: 0; transform: scale(1.06); filter: blur(6px); pointer-events: none; }
+.dp-splash-glow { position: absolute; border-radius: 50%; filter: blur(70px); opacity: .55; animation: dp-glow-float 9s ease-in-out infinite alternate; }
+.glow-a { width: 52vmax; height: 52vmax; left: -18vmax; top: -22vmax; background: #2563eb; }
+.glow-b { width: 44vmax; height: 44vmax; right: -16vmax; top: 8vmax; background: #c026d3; animation-delay: -3s; }
+.glow-c { width: 40vmax; height: 40vmax; left: 30vmax; bottom: -24vmax; background: #7c3aed; animation-delay: -6s; }
+@keyframes dp-glow-float { from { transform: translate(0,0) scale(1); } to { transform: translate(4vmax,3vmax) scale(1.15); } }
+.dp-splash-grid { position: absolute; inset: 0; background-image: linear-gradient(rgba(148,184,255,.07) 1px, transparent 1px), linear-gradient(90deg, rgba(148,184,255,.07) 1px, transparent 1px); background-size: 56px 56px; mask-image: radial-gradient(70% 60% at 50% 45%, #000 30%, transparent 100%); animation: dp-grid-move 14s linear infinite; }
+@keyframes dp-grid-move { from { background-position: 0 0, 0 0; } to { background-position: 56px 56px, 56px 56px; } }
+.dp-splash-skip { position: absolute; top: 20px; right: 22px; z-index: 2; padding: 7px 16px; border-radius: 999px; border: 1px solid rgba(255,255,255,.28); background: rgba(255,255,255,.08); color: rgba(255,255,255,.85); font-size: 13px; cursor: pointer; backdrop-filter: blur(10px); transition: background .25s; }
+.dp-splash-skip:hover { background: rgba(255,255,255,.18); }
+.dp-splash-inner { position: relative; z-index: 1; text-align: center; padding: 24px; max-width: 880px; width: 100%; }
+.dp-splash-line, .dp-splash-title, .dp-splash-card, .dp-splash-brand, .dp-splash-enter { opacity: 0; animation: dp-rise 1s cubic-bezier(.2,.7,.2,1) forwards; }
+@keyframes dp-rise { from { opacity: 0; transform: translateY(26px); filter: blur(8px); } to { opacity: 1; transform: translateY(0); filter: blur(0); } }
+.dp-splash-line { font-size: clamp(15px, 2.6vw, 21px); color: rgba(226,236,255,.82); letter-spacing: .04em; margin: 0 0 14px; animation-delay: .25s; }
+.dp-splash-title { font-size: clamp(30px, 6.4vw, 56px); font-weight: 800; line-height: 1.2; margin: 0 0 34px; animation-delay: 1.15s; }
+.dp-splash-title span { background: linear-gradient(92deg, #60a5fa, #e879f9 55%, #fbbf24); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.dp-splash-features { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 14px; margin: 0 auto 36px; max-width: 680px; }
+.dp-splash-card { padding: 18px 20px; border-radius: 18px; text-align: left; background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.16); backdrop-filter: blur(14px); box-shadow: inset 0 1px 0 rgba(255,255,255,.18), 0 18px 40px rgba(0,0,0,.35); }
+.dp-splash-card strong { display: block; font-size: 17px; margin-bottom: 5px; }
+.dp-splash-card small { color: rgba(226,236,255,.72); font-size: 13.5px; line-height: 1.55; }
+.card-1 { animation-delay: 2.1s; } .card-2 { animation-delay: 2.45s; } .card-3 { animation-delay: 2.8s; } .card-4 { animation-delay: 3.15s; }
+.dp-splash-brand { display: flex; align-items: center; justify-content: center; gap: 14px; margin-bottom: 26px; animation-delay: 3.8s; }
+.dp-splash-logo { width: 52px; height: 52px; border-radius: 15px; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 20px; color: #fff; background: linear-gradient(140deg, #2563eb, #9333ea); box-shadow: 0 12px 32px rgba(79,70,229,.55), inset 0 1px 0 rgba(255,255,255,.4); animation: dp-logo-pulse 2.6s ease-in-out infinite; }
+@keyframes dp-logo-pulse { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+.dp-splash-name { font-size: clamp(24px, 4.6vw, 36px); font-weight: 800; letter-spacing: .02em; }
+.dp-splash-enter { padding: 14px 46px; border: none; border-radius: 999px; font-size: 17px; font-weight: 700; color: #fff; cursor: pointer; background: linear-gradient(92deg, #2563eb, #9333ea); box-shadow: 0 14px 38px rgba(79,70,229,.55), inset 0 1px 0 rgba(255,255,255,.35); transition: transform .25s, box-shadow .25s; animation-delay: 4.3s; }
+.dp-splash-enter:hover { transform: translateY(-2px) scale(1.03); box-shadow: 0 20px 46px rgba(79,70,229,.7), inset 0 1px 0 rgba(255,255,255,.35); }
+@media (max-width: 640px) { .dp-splash-features { grid-template-columns: 1fr; gap: 10px; margin-bottom: 26px; } .dp-splash-card { padding: 13px 16px; } .dp-splash-title { margin-bottom: 24px; } }
+
+/* 开场动画增强 */
+.dp-splash-canvas { position: absolute; inset: 0; }
+.dp-splash-ring { position: absolute; width: 78vmin; height: 78vmin; border-radius: 50%; background: conic-gradient(from 0deg, transparent 0 68%, rgba(96,165,250,.5) 82%, rgba(232,121,249,.55) 92%, transparent 100%); -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 3px), #000 calc(100% - 2px)); mask: radial-gradient(farthest-side, transparent calc(100% - 3px), #000 calc(100% - 2px)); animation: dp-ring-spin 7s linear infinite; opacity: .8; }
+@keyframes dp-ring-spin { to { transform: rotate(360deg); } }
+.dp-splash-title span { background-size: 220% 100%; animation: dp-title-shine 3.2s ease-in-out infinite; }
+@keyframes dp-title-shine { 0%,100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
+.dp-splash-card { position: relative; transition: transform .35s cubic-bezier(.2,.7,.2,1), border-color .35s, background .35s; }
+.dp-splash-card:hover { transform: translateY(-5px) scale(1.02); border-color: rgba(147,197,253,.65); background: rgba(255,255,255,.12); }
+.dp-splash-card::after { content: ''; position: absolute; inset: 0; border-radius: inherit; background: linear-gradient(115deg, transparent 30%, rgba(255,255,255,.22) 50%, transparent 70%); background-size: 250% 100%; background-position: 120% 0; pointer-events: none; }
+.dp-splash-card:hover::after { animation: dp-card-sweep .8s ease; }
+@keyframes dp-card-sweep { to { background-position: -120% 0; } }
+.dp-splash-enter { position: relative; }
+.dp-splash-enter::before { content: ''; position: absolute; inset: -6px; border-radius: 999px; border: 2px solid rgba(147,197,253,.65); animation: dp-enter-pulse 1.8s ease-out infinite; }
+@keyframes dp-enter-pulse { 0% { transform: scale(.96); opacity: .9; } 100% { transform: scale(1.14); opacity: 0; } }
+.dp-splash-logo { position: relative; }
+.dp-splash-logo::after { content: ''; position: absolute; inset: -9px; border-radius: 22px; border: 1.5px dashed rgba(147,197,253,.55); animation: dp-ring-spin 12s linear infinite; }
+img.dp-splash-logo { object-fit: contain; background: rgba(255,255,255,.06); padding: 6px; }
+
+/* 开场改纯白 */
+.dp-splash { background: #ffffff; color: #0f172a; }
+.dp-splash-glow { opacity: .28; }
+.dp-splash-grid { background-image: linear-gradient(rgba(37,99,235,.08) 1px, transparent 1px), linear-gradient(90deg, rgba(37,99,235,.08) 1px, transparent 1px); }
+.dp-splash-line { color: rgba(15,23,42,.62); }
+.dp-splash-card { background: rgba(255,255,255,.66); border-color: rgba(15,23,42,.1); box-shadow: 0 18px 42px rgba(37,99,235,.13), inset 0 1px 0 rgba(255,255,255,.9); }
+.dp-splash-card small { color: rgba(15,23,42,.6); }
+.dp-splash-card:hover { background: rgba(255,255,255,.9); border-color: rgba(37,99,235,.45); }
+.dp-splash-skip { border-color: rgba(15,23,42,.18); background: rgba(255,255,255,.7); color: rgba(15,23,42,.75); }
+.dp-splash-skip:hover { background: rgba(37,99,235,.08); }
+img.dp-splash-logo { background: none; padding: 0; box-shadow: none; border-radius: 0; }
+.dp-splash-logo::after { display: none; }
+
+/* 开场动画放慢一倍 */
+.dp-splash-line, .dp-splash-title, .dp-splash-card, .dp-splash-brand, .dp-splash-enter { animation-duration: 2s; }
+.dp-splash-line { animation-delay: .5s; }
+.dp-splash-title { animation-delay: 2.3s; }
+.card-1 { animation-delay: 4.2s; } .card-2 { animation-delay: 4.9s; } .card-3 { animation-delay: 5.6s; } .card-4 { animation-delay: 6.3s; }
+.dp-splash-brand { animation-delay: 7.6s; }
+.dp-splash-enter { animation-delay: 8.6s; }
+.dp-splash { transition-duration: 1.3s; }
+
+/* 上半部分加快，去掉模糊 */
+@keyframes dp-rise { from { opacity: 0; transform: translateY(26px); } to { opacity: 1; transform: translateY(0); } }
+.dp-splash-line { animation-duration: 1s; animation-delay: .25s; }
+.dp-splash-title { animation-duration: 1s; animation-delay: 1.15s; }
+
+/* 上下衔接加快 */
+.card-1 { animation-delay: 2.4s; } .card-2 { animation-delay: 3.1s; } .card-3 { animation-delay: 3.8s; } .card-4 { animation-delay: 4.5s; }
+.dp-splash-brand { animation-delay: 5.6s; }
+.dp-splash-enter { animation-delay: 6.4s; }

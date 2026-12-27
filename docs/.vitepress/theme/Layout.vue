@@ -3,6 +3,7 @@ import DefaultTheme from 'vitepress/theme'
 import { useData } from 'vitepress'
 import { nextTick, onMounted, watch } from 'vue'
 import HomePage from './HomePage.vue'
+import Splash from './Splash.vue'
 
 const { frontmatter, page } = useData()
 
@@ -43,6 +44,6 @@ watch(() => page.value.relativePath, () => nextTick(decorateScreenshotSlots))
 </script>
 
 <template>
-  <HomePage v-if="frontmatter.layout === 'custom-home'" />
+  <template v-if="frontmatter.layout === 'custom-home'"><Splash /><HomePage /></template>
   <DefaultTheme.Layout v-else />
 </template>
