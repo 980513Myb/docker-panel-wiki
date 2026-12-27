@@ -7,7 +7,8 @@ const leaving = ref(false)
 function enter() {
   try { sessionStorage.setItem('dp-splash-seen', '1') } catch {}
   leaving.value = true
-  setTimeout(() => { show.value = false }, 650)
+  document.body.style.overflow = ''
+  setTimeout(() => { show.value = false }, 1300)
 }
 
 let raf = 0
