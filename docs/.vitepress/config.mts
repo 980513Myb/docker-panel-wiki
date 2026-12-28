@@ -81,9 +81,6 @@ export default defineConfig({
     sidebarMenuLabel: '目录',
     returnToTopLabel: '返回顶部',
     externalLinkIcon: true,
-    socialLinks: [
-      { icon: 'github', link: 'https://github.com/980513Myb/docker-panel-wiki' }
-    ],
     footer: {
       message: 'Docker navigation, automated.',
       copyright: 'Docker-Panel Wiki'
